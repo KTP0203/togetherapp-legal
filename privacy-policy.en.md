@@ -28,7 +28,7 @@ Together is operated by an independent developer based in Malaysia. You can cont
 - Chat messages exchanged between you and your partner
 - Notes and reminders you create within the App
 - AI character setup (nickname, personality description, conversation style samples you provide)
-- Imported chat data — when you upload prior WhatsApp/text exports to train your AI partner; these are stored for that purpose only and you can delete them at any time
+- Imported chat data — when you upload prior chat exports (WhatsApp, Facebook Messenger, or Instagram) to train your AI partner; these are parsed locally in your browser, only a distilled style profile is stored on our servers (not the original messages), and you can delete it at any time
 
 ### 2.4 Device and Technical Data
 - Firebase Cloud Messaging (FCM) push notification token
